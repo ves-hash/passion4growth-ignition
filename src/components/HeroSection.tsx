@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { Button } from '@/components/ui/button';
 import { ArrowRight, CheckCircle2 } from 'lucide-react';
+import { BOOKING_URL } from '@/lib/links';
 
 interface PersonaOption {
   key: string;
@@ -19,14 +20,14 @@ const HeroSection = () => {
       label: 'SaaS Founder',
       headline: 'Land Enterprise Deals with Buying Teams That Matter',
       subheadline: 'Stand out in crowded categories, trigger intent on LinkedIn, and build a pipeline you can forecast.',
-      proof: 'Recent wins: ACVs ↑, cycle time ↓'
+      proof: 'Recent wins: higher ACVs, shorter cycles'
     },
     {
       key: 'logistics',
       label: 'Logistics Executive',
       headline: 'Win Strategic Partnerships in Logistics & 3PL',
       subheadline: 'Positioning + targeted outreach to decision-makers that convert into long-term contracts.',
-      proof: '45 meetings in 2 months — logistics case'
+      proof: '45 meetings in 2 months (logistics case)'
     },
     {
       key: 'wholesale',
@@ -47,7 +48,7 @@ const HeroSection = () => {
   const currentPersona = personaOptions.find(p => p.key === selectedPersona) || personaOptions[0];
 
   return (
-    <section className="relative overflow-hidden bg-gradient-to-br from-background via-background to-accent-light/5 pt-20 pb-24 sm:pt-24 sm:pb-32">
+    <section id="hero" className="relative overflow-hidden bg-gradient-to-br from-background via-background to-accent-light/5 pt-20 pb-24 sm:pt-24 sm:pb-32">
       <div className="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjAiIGhlaWdodD0iNjAiIHZpZXdCb3g9IjAgMCA2MCA2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48ZyBmaWxsPSJub25lIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiPjxnIGZpbGw9IiNlYTFkMjUiIGZpbGwtb3BhY2l0eT0iMC4wMiI+PGNpcmNsZSBjeD0iMzAiIGN5PSIzMCIgcj0iMiIvPjwvZz48L2c+PC9zdmc+')] opacity-40"></div>
       
       <div className="container relative mx-auto px-4 sm:px-6 lg:px-8">
@@ -96,13 +97,10 @@ const HeroSection = () => {
                 {/* CTAs */}
                 <div className="flex flex-col sm:flex-row gap-4 pt-4">
                   <Button variant="primary" size="lg" className="group" asChild>
-                    <a href="#book-call">
+                    <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer">
                       Book a Strategy Call
                       <ArrowRight className="ml-2 h-4 w-4 transition-transform group-hover:translate-x-1" />
                     </a>
-                  </Button>
-                  <Button variant="outline" size="lg" asChild>
-                    <a href="#case-studies">See Case Studies</a>
                   </Button>
                 </div>
               </div>

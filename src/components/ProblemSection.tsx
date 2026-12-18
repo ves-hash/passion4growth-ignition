@@ -4,7 +4,7 @@ const ProblemSection = () => {
   const pains = [
     {
       icon: AlertTriangle,
-      text: "You're visible — but not to the right people."
+      text: "You're visible, just not to the right people."
     },
     {
       icon: Target,
@@ -17,7 +17,7 @@ const ProblemSection = () => {
   ];
 
   return (
-    <section className="py-24 bg-background">
+    <section id="problem" className="py-24 bg-background">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="max-w-4xl mx-auto text-center">
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground mb-12">
@@ -45,7 +45,7 @@ const ProblemSection = () => {
               This slows growth, leaks time, and hides the real opportunities.
             </p>
             <p className="text-lg text-foreground max-w-3xl mx-auto">
-              We combine positioning, targeted visibility, partnerships, and BD systems so you win bigger, better deals — predictably.
+              We combine positioning, targeted visibility, partnerships, and BD systems so you win bigger, better deals predictably.
             </p>
           </div>
         </div>

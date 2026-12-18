@@ -19,12 +19,12 @@ const ServicesSection = () => {
       icon: BarChart3,
       name: 'Deal Flow & Ops',
       outcome: 'A pipeline you can trust.',
-      bullets: ['CRM hygiene', 'Weekly KPIs', 'Learn → optimize → scale']
+      bullets: ['CRM hygiene', 'Weekly KPIs', 'Learn + optimize + scale']
     }
   ];
 
   return (
-    <section className="py-24 bg-gradient-to-br from-secondary/30 to-background">
+    <section id="services" className="py-24 bg-gradient-to-br from-secondary/30 to-background">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="max-w-4xl mx-auto text-center mb-16">
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground mb-6">

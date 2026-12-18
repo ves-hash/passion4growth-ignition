@@ -1,5 +1,6 @@
 import { Button } from '@/components/ui/button';
 import { ArrowRight, Calendar } from 'lucide-react';
+import { BOOKING_URL } from '@/lib/links';
 
 const CTASection = () => {
   return (
@@ -24,7 +25,7 @@ const CTASection = () => {
                 className="w-full sm:w-auto bg-white text-primary hover:bg-white/90 shadow-strong"
                 asChild
               >
-                <a href="https://calendly.com/your-link?timezone=Europe/Sofia" target="_blank" rel="noopener noreferrer">
+                <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer">
                   <Calendar className="mr-2 h-5 w-5" />
                   Book Your Strategy Call
                   <ArrowRight className="ml-2 h-4 w-4" />

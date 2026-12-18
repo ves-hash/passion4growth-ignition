@@ -1,6 +1,6 @@
-import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
-import { ArrowRight, CheckCircle2 } from 'lucide-react';
+import { CheckCircle2 } from 'lucide-react';
+import { BOOKING_URL } from '@/lib/links';
 
 const ProgramsSection = () => {
   const programs = [
@@ -12,7 +12,7 @@ const ProgramsSection = () => {
         'Offer packaging & pricing tests',
         'Co-selling partner acquisition'
       ],
-      cta: { label: 'Discuss GTM', href: '#book-call' }
+      cta: { label: 'Discuss GTM', href: BOOKING_URL }
     },
     {
       name: 'LinkedIn Growth Accelerator',
@@ -22,7 +22,7 @@ const ProgramsSection = () => {
         'Signal-based outbound',
         'SQL visibility reporting'
       ],
-      cta: { label: 'Explore the Accelerator', href: '/services#accelerator' }
+      cta: { label: 'Explore the Accelerator', href: BOOKING_URL }
     },
     {
       name: 'Business Development (BDaS)',
@@ -32,12 +32,12 @@ const ProgramsSection = () => {
         'CRM + KPIs + weekly optimization',
         'Executive insights, not noise'
       ],
-      cta: { label: 'See If We\'re a Fit', href: '#book-call' }
+      cta: { label: 'See If We\'re a Fit', href: BOOKING_URL }
     }
   ];
 
   return (
-    <section className="py-24 bg-background">
+    <section id="programs" className="py-24 bg-background">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="max-w-4xl mx-auto text-center mb-16">
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground mb-6">
@@ -69,19 +69,6 @@ const ProgramsSection = () => {
                     </li>
                   ))}
                 </ul>
-
-                <div className="pt-4 border-t border-border">
-                  <Button 
-                    variant="outline" 
-                    className="w-full group-hover:bg-primary group-hover:text-primary-foreground group-hover:border-primary" 
-                    asChild
-                  >
-                    <a href={program.cta.href}>
-                      {program.cta.label}
-                      <ArrowRight className="ml-2 h-4 w-4" />
-                    </a>
-                  </Button>
-                </div>
               </CardContent>
             </Card>
           ))}

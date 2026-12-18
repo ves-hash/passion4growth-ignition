@@ -1,15 +1,16 @@
 import { useState } from 'react';
 import { Button } from '@/components/ui/button';
 import { Menu, X } from 'lucide-react';
+import { BOOKING_URL } from '@/lib/links';
 
 const Header = () => {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   const navItems = [
-    { label: 'Programs', href: '/programs' },
-    { label: 'Services', href: '/services' },
-    { label: 'Case Studies', href: '/case-studies' },
-    { label: 'Insights', href: '/insights' }
+    { label: 'Services', href: '#services' },
+    { label: 'Programs', href: '#programs' },
+    { label: 'Case Studies', href: '#case-studies' },
+    { label: 'FAQ', href: '#faq' }
   ];
 
   return (
@@ -18,13 +19,9 @@ const Header = () => {
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
           <div className="flex-shrink-0">
-            <a href="/" className="flex items-center space-x-2">
-              <div className="w-8 h-8 bg-gradient-to-br from-primary to-accent rounded-lg flex items-center justify-center">
-                <span className="text-white font-bold text-sm">P4G</span>
-              </div>
-              <span className="font-montserrat font-bold text-xl text-foreground">
-                Passion4Growth
-              </span>
+            <a href="#hero" className="flex items-center">
+              <img src="/p4g_logo_long.png" alt="Passion4Growth" className="h-8 w-auto" />
+              <span className="sr-only">Passion4Growth</span>
             </a>
           </div>
 
@@ -44,7 +41,7 @@ const Header = () => {
           {/* CTA Button */}
           <div className="hidden md:flex">
             <Button variant="primary" size="default" asChild>
-              <a href="#book-call">Book a Strategy Call</a>
+              <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer">Book a Strategy Call</a>
             </Button>
           </div>
 
@@ -76,7 +73,7 @@ const Header = () => {
               ))}
               <div className="px-3 py-2">
                 <Button variant="primary" size="default" className="w-full" asChild>
-                  <a href="#book-call">Book a Strategy Call</a>
+                  <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer">Book a Strategy Call</a>
                 </Button>
               </div>
             </div>

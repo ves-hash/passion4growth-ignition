@@ -1,29 +1,29 @@
-import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
-import { ArrowRight, TrendingUp } from 'lucide-react';
+import { TrendingUp } from 'lucide-react';
+import { BOOKING_URL } from '@/lib/links';
 
 const CaseStudiesSection = () => {
   const caseStudies = [
     {
-      client: 'Dilon',
+      client: 'WholeBeauty',
       result: '45 meetings in 2 months + major logistics partnership',
       before: 'Low brand visibility. No structure in outbound.',
       after: 'Consistent meetings with top-tier decision-makers and a flagship partnership.',
-      cta: { label: 'View Case', href: '/case-studies/dilon' }
+      cta: { label: 'Book a Strategy Call', href: BOOKING_URL }
     },
     {
       client: 'Direx',
       result: '20 qualified leads per month in a complex B2B niche',
       before: 'Reliance on referrals only.',
       after: 'New-market entry strategy delivering partnerships within weeks.',
-      cta: { label: 'View Case', href: '/case-studies/direx' }
+      cta: { label: 'Book a Strategy Call', href: BOOKING_URL }
     },
     {
       client: 'Craftberry',
       result: 'Stronger inbound pipeline and higher SQL quality',
       before: 'Limited awareness in target industries.',
       after: 'Positioning + outreach system attracting ideal buyers.',
-      cta: { label: 'View Case', href: '/case-studies/craftberry' }
+      cta: { label: 'Book a Strategy Call', href: BOOKING_URL }
     }
   ];
 
@@ -64,20 +64,6 @@ const CaseStudiesSection = () => {
                     <h4 className="font-medium text-sm text-muted-foreground mb-1">After:</h4>
                     <p className="text-foreground text-sm">{study.after}</p>
                   </div>
-                </div>
-
-                <div className="pt-4 border-t border-border">
-                  <Button 
-                    variant="outline" 
-                    size="sm" 
-                    className="w-full group-hover:bg-primary group-hover:text-primary-foreground group-hover:border-primary"
-                    asChild
-                  >
-                    <a href={study.cta.href}>
-                      {study.cta.label}
-                      <ArrowRight className="ml-2 h-4 w-4" />
-                    </a>
-                  </Button>
                 </div>
               </CardContent>
             </Card>
