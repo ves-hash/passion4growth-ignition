@@ -20,7 +20,7 @@ const Footer = () => {
     {
       title: 'Connect',
       links: [
-        { label: 'Email', href: 'mailto:hello@passion4growth.com' },
+        { label: 'Email', href: 'mailto:hello@passion4growth.biz' },
         { label: 'LinkedIn', href: 'https://www.linkedin.com/company/passion4growth/' }
       ]
     }
@@ -69,7 +69,7 @@ const Footer = () => {
               Copyright Passion4Growth. All rights reserved.
             </p>
             <div className="flex space-x-4 mt-4 md:mt-0">
-              <a href="mailto:hello@passion4growth.com" className="text-white/60 hover:text-white text-sm transition-colors duration-200">
+              <a href="mailto:hello@passion4growth.biz" className="text-white/60 hover:text-white text-sm transition-colors duration-200">
                 Contact
               </a>
             </div>
